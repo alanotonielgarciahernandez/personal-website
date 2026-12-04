@@ -103,16 +103,16 @@ export const AppNavbar = ( { currentLocale, onLanguageToggle, onNavigate }: AppN
 
             <hr />
 
-            { /* Personal Projects button. */ }
+            { /* Personal Portfolio button. */ }
             <Button
                 className='d-flex btn-transparent mb-3'
-                href='https://projects.alanotonielgarciahernandez.com'
+                href='https://portfolio.alanotonielgarciahernandez.com'
                 target='_blank'
                 rel='noreferrer'
             >
                 <i className='bi bi-box-arrow-up-right me-2' />
                 
-                Personal Projects
+                Personal Portfolio
             </Button>
 
             { /* Language switcher. */ }
