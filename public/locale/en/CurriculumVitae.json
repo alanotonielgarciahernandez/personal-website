@@ -113,7 +113,7 @@
             {
                 "id": "personal-projects",
                 
-                "name": "Alan Otoniel García Hernández Personal Projects.",
+                "name": "Personal Projects.",
                 
                 "technologies": ["JavaScript", "React", "SCSS", "Go", "GraphQL", "MongoDB"],
                 
@@ -122,6 +122,45 @@
                 "image": "/images/personal-projects.png",
 
                 "link": "https://projects.alanotonielgarciahernandez.com"
+            },
+            {
+                "id": "personal-portfolio",
+                
+                "name": "Personal Portfolio.",
+                
+                "technologies": ["Flutter", "Dart"],
+                
+                "description": "Flutter web portfolio with a vertical landing page for projects and certificates.",
+
+                "image": "/images/personal-portfolio.png",
+
+                "link": "https://portfolio.alanotonielgarciahernandez.com"
+            },
+            {
+                "id": "pass-the-bomb-idea",
+                
+                "name": "Pass the Bomb Idea.",
+                
+                "technologies": ["Roblox Studio", "Lua"],
+                
+                "description": "Roblox experience inspired by Pass the Bomb. One player carries the bomb; the last player standing wins.",
+
+                "image": "/images/pass-the-bomb-idea.png",
+
+                "link": "https://www.roblox.com/games/8321355573/Pass-The-Bomb-Idea"
+            },
+            {
+                "id": "tower-of-hell-idea",
+                
+                "name": "Tower of Hell Idea.",
+                
+                "technologies": ["Roblox Studio", "Lua"],
+                
+                "description": "Roblox experience inspired by Tower of Hell. Climb a randomly generated tower before the timer runs out.",
+
+                "image": "/images/pass-the-bomb-idea.png",
+
+                "link": "https://www.roblox.com/games/8320991483/Tower-of-Hell-Idea"
             }
         ]
     }
